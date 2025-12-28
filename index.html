@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="card">
+    <h1>
+      Generate a <br />
+      <span>random password</span>
+    </h1>
+
+    <p class="subtitle">Never use an insecure password again.</p>
+
+    <button class="generate-btn" id="password-el" onclick="generatePassword()">
+      Generate passwords
+    </button>
+
+    <div class="divider"></div>
+
+    <div class="passwords">
+      <div class="password-box" id="box-one"></div>
+      <div class="password-box" id="box-two"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+</html>
